@@ -1,0 +1,5 @@
+model\ChordTest.class
+model\NoteTest.class
+model\IntervalTest.class
+model\ScaleTest.class
+model\FretboardTest.class

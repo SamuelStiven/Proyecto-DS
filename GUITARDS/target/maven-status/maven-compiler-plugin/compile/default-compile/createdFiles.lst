@@ -1,0 +1,10 @@
+model\VoicingScore.class
+model\Interval.class
+model\Scale.class
+model\Note.class
+model\Tuning.class
+util\MusicConstants.class
+model\Chord.class
+model\VoicingFinder.class
+Main_proyect.class
+model\Fretboard.class
